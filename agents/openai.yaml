@@ -1,0 +1,7 @@
+interface:
+  display_name: "Financial Logic Visualizer"
+  short_description: "Visualize capital-market transmission chains"
+  default_prompt: "Use $financial-logic-visualizer to explain a capital-market event with a Mermaid transmission chain across U.S. stocks, Hong Kong stocks, and A-shares."
+
+policy:
+  allow_implicit_invocation: true
